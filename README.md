@@ -1,4 +1,4 @@
-Looking for a fun and fast-paced game that’s easy to learn but hard to master? [slope game](https://slope3.com) is the perfect choice. This endless 3D running game puts your reflexes to the test as you control a rolling ball down a twisting, turning tunnel suspended in space. Simple in design but intense in gameplay, Slope Run has become a go-to for fans of action and arcade-style games.
+Looking for a fun and fast-paced game that’s easy to learn but hard to master? [slope run](https://slope3.com/slope-run) is the perfect choice. This endless 3D running game puts your reflexes to the test as you control a rolling ball down a twisting, turning tunnel suspended in space. Simple in design but intense in gameplay, Slope Run has become a go-to for fans of action and arcade-style games.
 
 What Makes Slope Run So Addictive?
 
